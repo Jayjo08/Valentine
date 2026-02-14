@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Valentine's Day 💗</title>
+  <meta name="description" content="A sweet Valentine message page." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Noto+Sans+Khmer:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--pink:#ff4d88;--soft:#fff0f6;--card:#ffffff;--text:#1f2937}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:"Poppins","Noto Sans Khmer",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#ffe6f0,#fff);color:var(--text)}
+    .wrap{max-width:900px;margin:0 auto;padding:20px}
+    header{display:flex;justify-content:center;align-items:center;padding:24px 0}
+    .badge{background:#fff;border-radius:999px;padding:8px 16px;box-shadow:0 10px 25px rgba(0,0,0,.08);font-weight:700;color:var(--pink)}
+    .hero{display:grid;gap:18px;place-items:center;text-align:center;padding:20px}
+    h1{font-size:42px;margin:10px 0 0;color:var(--pink)}
+    .sub{opacity:.8}
+    .card{background:var(--card);border-radius:24px;padding:26px;box-shadow:0 20px 40px rgba(0,0,0,.08);margin-top:18px}
+    .msg{font-size:18px;line-height:1.9}
+    .heart{font-size:28px;animation:beat 1.2s infinite}
+    footer{margin:30px 0 10px;text-align:center;opacity:.7}
+    @keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+    .hearts span{position:fixed;bottom:-40px;color:#ff7aa8;animation:rise linear infinite;opacity:.5}
+    .hearts span:nth-child(1){left:10%;animation-duration:12s;font-size:22px}
+    .hearts span:nth-child(2){left:25%;animation-duration:10s;font-size:16px}
+    .hearts span:nth-child(3){left:40%;animation-duration:14s;font-size:20px}
+    .hearts span:nth-child(4){left:55%;animation-duration:11s;font-size:18px}
+    .hearts span:nth-child(5){left:70%;animation-duration:13s;font-size:24px}
+    .hearts span:nth-child(6){left:85%;animation-duration:9s;font-size:17px}
+    @keyframes rise{to{transform:translateY(-110vh)}}
+    .btn{display:inline-block;margin-top:16px;background:var(--pink);color:#fff;padding:12px 18px;border-radius:14px;font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="hearts" aria-hidden="true">
+    <span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span>
+  </div>
+  <div class="wrap">
+    <header>
+      <div class="badge">For You 💗</div>
+    </header>
+
+    <section class="hero">
+      <div class="heart">💗</div>
+      <h1>Happy Valentine’s Day</h1>
+      <div class="sub">No matter the distance…</div>
+    </section>
+
+    <section class="card">
+      <div class="msg">
+        ទោះបីអ្នកនៅឆ្ងាយ ក៏អ្នកនៅជិតក្នុងបេះដូងខ្ញុំជានិច្ច។<br>
+        ខ្ញុំនឹកអ្នកខ្លាំងណាស់ ពាក្យមិនអាចពិពណ៌នាបានទេ ប៉ុន្តែការស្រឡាញ់អ្នកធ្វើឲ្យចម្ងាយមើលទៅងាយស្រួល។<br>
+        រាល់ថ្ងៃ ខ្ញុំអរគុណដែលមានអ្នកក្នុងជីវិតខ្ញុំ។<br>
+        សូមរង់ចាំខ្ញុំនៅទីនេះ ខ្ញុំស្រឡាញ់អ្នកកាន់តែច្រើនរាល់ថ្ងៃ។ 💗
+      </div>
+      <a class="btn" href="#" onclick="alert('I love you! 💗')">Tap me</a>
+    </section>
+
+    <footer>
+      Made with love 💗
+    </footer>
+  </div>
+</body>
+</html>
